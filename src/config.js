@@ -3,8 +3,8 @@
  * Dizayn va animatsiyalar chorlove.uz "swan-garden" shabloniga mos.
  */
 export const config = {
-  groomName: "Muhammad",
-  brideName: "Xadicha",
+  groomName: "Javohir",
+  brideName: "Shahrizoda",
 
   date: "2026-12-16",
   time: "18:00",
