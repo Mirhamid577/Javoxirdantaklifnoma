@@ -3,20 +3,20 @@
  * Dizayn va animatsiyalar chorlove.uz "swan-garden" shabloniga mos.
  */
 export const config = {
-  groomName: "Javohir",
-  brideName: "Shahrizoda",
+  groomName: "Javoxir",
+  brideName: "Shaxrizoda",
 
-  date: "2026-12-16",
+  date: "2027-01-10",
   time: "18:00",
 
-  locationName: "Navro'z To'yxonasi",
-  address: "Toshkent viloyati, Chirchiq shahri",
+  locationName: "Yakkasaroy katta zali",
+  address: "Toshkent, Abdulla Qahhor ko'chasi, 40G",
   mapUrl:
-    "https://yandex.uz/maps/geo/toshkent/771288885/?ll=69.279737%2C41.311151&z=12",
+    "https://yandex.uz/maps/org/yakka_saroy/183122456222/",
   mapEmbed:
-    "https://yandex.uz/map-widget/v1/geo/toshkent/771288885/?ll=69.279737%2C41.311151&z=12",
+    "https://yandex.uz/map-widget/v1/?ll=69.260431%2C41.279496&z=17&pt=69.260431,41.279496,pm2rdm",
 
-  familyNames: "Abdurahmonovlar oilasi",
+  familyNames: "Mamasolievlar oilasi",
   message: "Sizni hayotimizdagi eng baxtli kun — to'yimizga taklif qilamiz",
 
   contactTitle: "Toy uchun onlayn taklifnomalar yaratamiz",
@@ -47,18 +47,14 @@ export const config = {
   },
 
   galleryImages: [
-    "/images/templates/orchid-amplop/gallery-2.webp",
-    "/images/templates/orchid-amplop/gallery-1.webp",
-    "/images/templates/orchid-amplop/gallery-3.webp",
-    "/images/templates/orchid-amplop/gallery-6.webp",
-    "/images/templates/orchid-amplop/gallery-4.webp",
-    "/images/templates/orchid-amplop/gallery-5.webp",
+    "/images/templates/orchid-amplop/couple-1.jpg",
+    "/images/templates/orchid-amplop/couple-2.jpg",
+    "/images/templates/orchid-amplop/couple-3.jpg",
   ],
 
   schedule: [
-    { time: "17:00", title: "Mehmonlarni kutib olish", icon: "champagne" },
-    { time: "18:00", title: "Nikoh marosimi", icon: "champagne" },
-    { time: "19:00", title: "Bazm va tantana", icon: "car" },
+    { time: "18:00", title: "Mehmonlarni kutib olish", icon: "champagne" },
+    { time: "18:30", title: "To'y va tantana boshlanishi", icon: "car" },
   ],
 
   wishes: [

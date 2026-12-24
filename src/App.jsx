@@ -8,9 +8,7 @@ import Countdown from "./components/Countdown.jsx";
 import Venue from "./components/Venue.jsx";
 import Program from "./components/Program.jsx";
 import Calendar from "./components/Calendar.jsx";
-import Gift from "./components/Gift.jsx";
 import Gallery from "./components/Gallery.jsx";
-import Wishes from "./components/Wishes.jsx";
 import Contacts from "./components/Contacts.jsx";
 import Footer from "./components/Footer.jsx";
 import MusicButton from "./components/MusicButton.jsx";
@@ -86,9 +84,7 @@ export default function App() {
             <Venue data={config} />
             <Program data={config} />
             <Calendar data={config} />
-            <Gift data={config} />
             <Gallery data={config} />
-            <Wishes data={config} />
             <Contacts data={config} />
             <Footer data={config} />
           </div>
