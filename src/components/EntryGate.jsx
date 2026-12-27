@@ -40,7 +40,7 @@ export default function EntryGate({ data, onOpen, onFinished }) {
       key="gate"
       role="button"
       tabIndex={0}
-      aria-label="Ochish uchun bosing"
+      aria-label="Нажмите, чтобы открыть"
       onClick={handleOpen}
       onKeyDown={(event) => {
         if (event.key === "Enter" || event.key === " ") {
@@ -79,7 +79,7 @@ export default function EntryGate({ data, onOpen, onFinished }) {
             : { duration: 2.8, repeat: Infinity, ease: "easeInOut" }
         }
       >
-        Ochish uchun bosing
+        Нажмите, чтобы открыть
       </motion.p>
     </motion.div>
   );

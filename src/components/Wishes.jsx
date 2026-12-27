@@ -29,10 +29,10 @@ export default function Wishes({ data }) {
     <Section>
       <Reveal className="relative z-10 flex flex-col items-center">
         <h2 className="font-great-vibes text-[44px] leading-tight text-[#a3233a]">
-          Tilaklar
+          Пожелания
         </h2>
         <p className="mt-2 max-w-[300px] font-cormorant-garamond text-lg italic leading-snug text-[#3b2a25]/85">
-          To'y egaslariga o'z ezgu tilaklaringizni qoldiring
+          Оставьте свои добрые пожелания молодожёнам
         </p>
       </Reveal>
 
@@ -42,8 +42,8 @@ export default function Wishes({ data }) {
             <input
               required
               maxLength={100}
-              aria-label="Ismingiz"
-              placeholder="Ismingiz"
+              aria-label="Ваше имя"
+              placeholder="Ваше имя"
               value={name}
               onChange={(event) => setName(event.target.value)}
               className="w-full rounded-xl border border-[#e7d3c8] bg-white/70 px-4 py-3 font-cormorant-garamond text-lg italic text-[#3b2a25] placeholder:text-[#3b2a25]/40 focus:border-[#a3233a]/50 focus:outline-none"
@@ -52,8 +52,8 @@ export default function Wishes({ data }) {
               required
               rows={2}
               maxLength={500}
-              aria-label="Kelin-kuyovga tilagingiz..."
-              placeholder="Kelin-kuyovga tilagingiz..."
+              aria-label="Пожелание молодожёнам..."
+              placeholder="Пожелание молодожёнам..."
               value={message}
               onChange={(event) => setMessage(event.target.value)}
               className="w-full resize-none rounded-xl border border-[#e7d3c8] bg-white/70 px-4 py-3 font-cormorant-garamond text-lg italic text-[#3b2a25] placeholder:text-[#3b2a25]/40 focus:border-[#a3233a]/50 focus:outline-none"
@@ -63,7 +63,7 @@ export default function Wishes({ data }) {
               className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#b98a91] py-3 font-cormorant-garamond text-lg italic text-white shadow-md transition-transform active:scale-[0.98]"
             >
               <Send size={16} aria-hidden="true" />
-              Tilak yuborish
+              Отправить пожелание
             </button>
           </form>
         </div>

@@ -43,10 +43,10 @@ export default function Calendar({ data }) {
     <Section>
       <Reveal className="relative z-10 flex flex-col items-center">
         <h2 className="font-great-vibes text-[52px] leading-tight text-[#a3233a]">
-          Kalendar
+          Календарь
         </h2>
         <p className="mt-2 max-w-[300px] font-cormorant-garamond text-lg italic leading-snug text-[#3b2a25]/60">
-          To'y kunini kalendarga belgilab qo&apos;ying
+          Отметьте день свадьбы в календаре
         </p>
       </Reveal>
 
@@ -59,7 +59,7 @@ export default function Calendar({ data }) {
             viewport={{ root: rootRef, once: true, amount: 0.4 }}
             transition={{ duration: 0.6, delay: 0.12 }}
           >
-            {calendar.monthName} {calendar.year}
+            {calendar.monthNameNom} {calendar.year}
           </motion.p>
 
           <motion.div
@@ -115,7 +115,7 @@ export default function Calendar({ data }) {
             transition={{ duration: 0.5, delay: 0.6 }}
           >
             <CalendarDays size={16} className="text-[#a3233a]/85" aria-hidden="true" />
-            Kalendariga qo&apos;shish
+            Добавить в календарь
           </motion.a>
         </div>
       </Reveal>

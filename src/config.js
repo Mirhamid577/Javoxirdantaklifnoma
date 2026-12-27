@@ -1,25 +1,25 @@
 /*
- * Barcha matn, sana, manzil va aloqa ma'lumotlari shu faylda.
- * Dizayn va animatsiyalar chorlove.uz "swan-garden" shabloniga mos.
+ * Все тексты, дата, адрес и контакты — в этом файле.
+ * Дизайн и анимации — по шаблону chorlove.uz "swan-garden".
  */
 export const config = {
-  groomName: "Javoxir",
-  brideName: "Shaxrizoda",
+  groomName: "Жавохир",
+  brideName: "Шахризода",
 
   date: "2027-01-10",
   time: "18:00",
 
-  locationName: "Yakkasaroy katta zali",
-  address: "Toshkent, Abdulla Qahhor ko'chasi, 40G",
+  locationName: "Банкетный зал «Яккасарай»",
+  address: "Ташкент, улица Абдуллы Каххара, 40Г",
   mapUrl:
     "https://yandex.uz/maps/org/yakka_saroy/183122456222/",
   mapEmbed:
     "https://yandex.uz/map-widget/v1/?ll=69.260431%2C41.279496&z=17&pt=69.260431,41.279496,pm2rdm",
 
-  familyNames: "Mamasolievlar oilasi",
-  message: "Sizni hayotimizdagi eng baxtli kun — to'yimizga taklif qilamiz",
+  familyNames: "Семья Мамасолиевых",
+  message: "Приглашаем вас на самый счастливый день нашей жизни — нашу свадьбу",
 
-  contactTitle: "Toy uchun onlayn taklifnomalar yaratamiz",
+  contactTitle: "Создаём онлайн-приглашения на свадьбу",
   telegram: "@Miragzamovm99",
   instagram: "@octa.weddinguz",
   phone: "+998 99 030 05 05",
@@ -27,9 +27,9 @@ export const config = {
   telegramHref: "https://t.me/Miragzamovm99",
   instagramHref: "https://instagram.com/octa.weddinguz",
 
-  giftText: "Sovg'a o'rniga karta orqali tabriklashingiz mumkin",
+  giftText: "Вместо подарка вы можете поздравить нас переводом на карту",
   giftCardNumber: "5614 6887 1048 3529",
-  giftCardOwner: "Muhammad O.",
+  giftCardOwner: "Мухаммад О.",
 
   musicUrl: "/music/Patrick Watson - Je te laisserai des mots.mp3",
 
@@ -53,45 +53,45 @@ export const config = {
   ],
 
   schedule: [
-    { time: "18:00", title: "Mehmonlarni kutib olish", icon: "champagne" },
-    { time: "18:30", title: "To'y va tantana boshlanishi", icon: "car" },
+    { time: "18:00", title: "Встреча гостей", icon: "champagne" },
+    { time: "18:30", title: "Начало свадьбы и торжества", icon: "car" },
   ],
 
   wishes: [
     {
       id: "demo-0",
-      name: "Azizbek",
-      message: "Baxtingiz abadiy, oilangiz doimo mehr va quvonchga to'la bo'lsin!",
+      name: "Азизбек",
+      message: "Пусть ваше счастье будет вечным, а семья всегда будет полна любви и радости!",
       createdAt: "10/15/2026",
     },
     {
       id: "demo-1",
-      name: "Madina",
-      message: "Nikoh to'yingiz muborak! Bir umr ahil va baxtli yashanglar.",
+      name: "Мадина",
+      message: "С днём свадьбы! Живите в согласии и счастье всю жизнь.",
       createdAt: "10/16/2026",
     },
     {
       id: "demo-2",
-      name: "Shahzoda",
-      message: "Yangi hayotingiz sevgi, hurmat va unutilmas lahzalarga boy bo'lsin!",
+      name: "Шахзода",
+      message: "Пусть ваша новая жизнь будет богата любовью, уважением и незабываемыми моментами!",
       createdAt: "10/17/2026",
     },
     {
       id: "demo-3",
-      name: "Javohir",
-      message: "Sizlarga uzoq umr, mustahkam oila va cheksiz baxt tilayman!",
+      name: "Жавохир",
+      message: "Желаю вам долгих лет жизни, крепкой семьи и безграничного счастья!",
       createdAt: "10/18/2026",
     },
     {
       id: "demo-4",
-      name: "Dilnoza",
-      message: "Muhabbatingiz yillar o'tgan sayin yanada mustahkam bo'lsin!",
+      name: "Дильноза",
+      message: "Пусть ваша любовь с каждым годом становится всё крепче!",
       createdAt: "10/18/2026",
     },
     {
       id: "demo-5",
-      name: "Sardor",
-      message: "To'yingiz muborak! Xonadoningizdan fayz, baraka va quvonch arimasin.",
+      name: "Сардор",
+      message: "С днём свадьбы! Пусть в вашем доме всегда будут достаток, благополучие и радость.",
       createdAt: "10/18/2026",
     },
   ],

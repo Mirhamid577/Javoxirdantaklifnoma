@@ -5,7 +5,7 @@ export default function MusicButton({ playing, onToggle }) {
     <div className="fixed bottom-8 right-8 z-[110]">
       <button
         type="button"
-        aria-label="Toggle music"
+        aria-label="Включить или выключить музыку"
         onClick={onToggle}
         className="flex h-14 w-14 items-center justify-center rounded-full bg-[#3b2a25]/85 text-white shadow-2xl backdrop-blur-md transition-transform active:scale-95"
       >

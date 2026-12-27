@@ -7,7 +7,7 @@ export default function Venue({ data }) {
     <Section>
       <Reveal className="relative z-10 flex flex-col items-center">
         <h2 className="font-great-vibes text-[44px] leading-tight text-[#a3233a]">
-          Manzil
+          Место
         </h2>
       </Reveal>
 
@@ -46,10 +46,10 @@ export default function Venue({ data }) {
           </span>
           <span className="flex-1">
             <span className="block font-cormorant-garamond text-lg italic leading-tight text-[#3b2a25]">
-              Xaritada ko'rish
+              Посмотреть на карте
             </span>
             <span className="block font-cormorant-garamond text-sm italic text-[#3b2a25]/60">
-              Xaritada ochish
+              Открыть карту
             </span>
           </span>
           <ExternalLink size={16} className="mr-2 text-[#3b2a25]/60" aria-hidden="true" />

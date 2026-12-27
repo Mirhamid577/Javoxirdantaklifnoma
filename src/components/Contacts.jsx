@@ -28,7 +28,7 @@ export default function Contacts({ data }) {
     <Section>
       <Reveal className="relative z-10 flex flex-col items-center">
         <h2 className="font-great-vibes text-[44px] leading-tight text-[#a3233a]">
-          Bog'lanish uchun
+          Контакты
         </h2>
         <p className="mt-2 max-w-[300px] font-cormorant-garamond text-lg italic leading-snug text-[#3b2a25]/85">
           {data.contactTitle}

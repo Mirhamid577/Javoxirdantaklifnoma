@@ -25,6 +25,18 @@ export default function App() {
     scrollRef.current?.scrollTo({ top: 0, behavior: "auto" });
   }, [gateVisible]);
 
+  useEffect(() => {
+    const audio = audioRef.current;
+    if (!audio) return undefined;
+    const onPlay = () => setPlaying(true);
+    const onPause = () => setPlaying(false);
+    audio.addEventListener("play", onPlay);
+    audio.addEventListener("pause", onPause);
+    return () => {
+      audio.removeEventListener("play", onPlay);
+      audio.removeEventListener("pause", onPause);
+    };
+  }, []);
 
   const toggleMusic = () => {
     const audio = audioRef.current;
@@ -85,8 +97,8 @@ export default function App() {
             <Program data={config} />
             <Calendar data={config} />
             <Gallery data={config} />
-            <Contacts data={config} />
             <Footer data={config} />
+            <Contacts data={config} />
           </div>
         </ScrollRootProvider>
 

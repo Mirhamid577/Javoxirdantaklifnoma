@@ -35,10 +35,10 @@ export default function Gallery({ data }) {
     <Section className="px-0!">
       <Reveal className="relative z-10 flex flex-col items-center px-6">
         <h2 className="font-great-vibes text-[44px] leading-tight text-[#a3233a]">
-          Galereya
+          Галерея
         </h2>
         <p className="mt-2 max-w-[300px] font-cormorant-garamond text-lg italic leading-snug text-[#3b2a25]/85">
-          Biz uchun qadrli lahzalar
+          Дорогие для нас моменты
         </p>
       </Reveal>
 
@@ -51,7 +51,7 @@ export default function Gallery({ data }) {
                 <div key={src} className="min-w-0 flex-[0_0_72%] px-2">
                   <button
                     type="button"
-                    aria-label={`Galereya ${index + 1}`}
+                    aria-label={`Фото ${index + 1}`}
                     onClick={() => setLightboxIndex(index)}
                     className={`block w-full cursor-zoom-in overflow-hidden rounded-t-full rounded-b-[28px] border-4 border-[#fffaf6] shadow-[0_18px_40px_rgba(90,61,51,0.22)] transition-all duration-500 ${
                       isActive ? "scale-100 opacity-100" : "scale-[0.86] opacity-60"
@@ -74,7 +74,7 @@ export default function Gallery({ data }) {
       <Reveal delay={0.2} className="relative z-10 mt-6 flex items-center gap-4">
         <button
           type="button"
-          aria-label="Oldingi"
+          aria-label="Назад"
           onClick={scrollPrev}
           className="flex h-9 w-9 items-center justify-center rounded-full border border-[#3b2a25]/25 bg-white/70 text-[#3b2a25] transition-colors hover:bg-white"
         >
@@ -85,7 +85,7 @@ export default function Gallery({ data }) {
             <button
               key={src}
               type="button"
-              aria-label={`Galereya ${index + 1}`}
+              aria-label={`Фото ${index + 1}`}
               onClick={() => emblaApi?.scrollTo(index)}
               className={`h-1.5 rounded-full transition-all ${
                 index === selected
@@ -97,7 +97,7 @@ export default function Gallery({ data }) {
         </div>
         <button
           type="button"
-          aria-label="Keyingi"
+          aria-label="Вперёд"
           onClick={scrollNext}
           className="flex h-9 w-9 items-center justify-center rounded-full border border-[#3b2a25]/25 bg-white/70 text-[#3b2a25] transition-colors hover:bg-white"
         >

@@ -16,7 +16,7 @@ export default function Program({ data }) {
           className="mb-3 h-16 w-16 object-contain"
         />
         <h2 className="font-great-vibes text-[44px] leading-tight text-[#a3233a]">
-          To'y Dasturi
+          Программа
         </h2>
       </Reveal>
 

@@ -18,20 +18,20 @@ export default function Countdown({ data }) {
   }, [target]);
 
   const cells = [
-    { value: left.days, label: "Kun" },
-    { value: left.hours, label: "Soat" },
-    { value: left.minutes, label: "Daqiqa" },
-    { value: left.seconds, label: "Soniya" },
+    { value: left.days, label: "Дней" },
+    { value: left.hours, label: "Часов" },
+    { value: left.minutes, label: "Минут" },
+    { value: left.seconds, label: "Секунд" },
   ];
 
   return (
     <Section>
       <Reveal className="relative z-10 flex flex-col items-center">
         <h2 className="font-great-vibes text-[44px] leading-tight text-[#a3233a]">
-          Qolgan vaqt
+          До свадьбы
         </h2>
         <p className="mt-2 max-w-[300px] font-cormorant-garamond text-lg italic leading-snug text-[#3b2a25]/85">
-          Bu lahzani intiqlik bilan kutyapmiz!
+          Мы с нетерпением ждём этого дня!
         </p>
       </Reveal>
 

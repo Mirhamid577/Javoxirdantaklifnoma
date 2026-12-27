@@ -89,7 +89,7 @@ export default function Hero({ data, active = false }) {
         transition={{ duration: 1, delay: active ? 1.4 : 0 }}
       >
         <span className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#5a3d33]">
-          Scroll
+          Листайте
         </span>
         <span className="flex h-9 w-6 justify-center rounded-full border-2 border-[#5a3d33] pt-1.5">
           <motion.span

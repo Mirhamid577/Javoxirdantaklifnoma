@@ -13,7 +13,7 @@ export default function Footer({ data }) {
     <Section>
       <div className="relative z-10 flex max-w-[320px] flex-col items-center">
         <Reveal className="font-cormorant-garamond text-xl italic leading-relaxed text-[#3b2a25]/85">
-          Sizni intizorlik bilan kutamiz.
+          Мы с нетерпением ждём вас.
         </Reveal>
 
         <Reveal delay={0.1} className="mt-7 font-great-vibes text-[34px] leading-tight text-[#5a3d33]">
@@ -32,7 +32,7 @@ export default function Footer({ data }) {
 
         <Reveal delay={0.34}>
           <p className="text-[9px] font-semibold uppercase tracking-[0.4em] text-[#a3233a]/70">
-            Hurmat bilan
+            С уважением
           </p>
           <p className="mt-2 font-great-vibes text-2xl text-[#a3233a]">
             {data.familyNames}

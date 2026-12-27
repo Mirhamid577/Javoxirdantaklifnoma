@@ -1,39 +1,54 @@
 export const WEEKDAYS_UPPER = [
-  "YAKSHANBA",
-  "DUSHANBA",
-  "SESHANBA",
-  "CHORSHANBA",
-  "PAYSHANBA",
-  "JUMA",
-  "SHANBA",
+  "ВОСКРЕСЕНЬЕ",
+  "ПОНЕДЕЛЬНИК",
+  "ВТОРНИК",
+  "СРЕДА",
+  "ЧЕТВЕРГ",
+  "ПЯТНИЦА",
+  "СУББОТА",
 ];
 
 export const WEEKDAYS = [
-  "Yakshanba",
-  "Dushanba",
-  "Seshanba",
-  "Chorshanba",
-  "Payshanba",
-  "Juma",
-  "Shanba",
+  "Воскресенье",
+  "Понедельник",
+  "Вторник",
+  "Среда",
+  "Четверг",
+  "Пятница",
+  "Суббота",
 ];
 
 export const MONTHS = [
-  "Yanvar",
-  "Fevral",
-  "Mart",
-  "Aprel",
-  "May",
-  "Iyun",
-  "Iyul",
-  "Avgust",
-  "Sentyabr",
-  "Oktyabr",
-  "Noyabr",
-  "Dekabr",
+  "января",
+  "февраля",
+  "марта",
+  "апреля",
+  "мая",
+  "июня",
+  "июля",
+  "августа",
+  "сентября",
+  "октября",
+  "ноября",
+  "декабря",
 ];
 
-export const CALENDAR_WEEKDAYS = ["Du", "Se", "Ch", "Pa", "Ju", "Sh", "Ya"];
+export const MONTHS_NOMINATIVE = [
+  "Январь",
+  "Февраль",
+  "Март",
+  "Апрель",
+  "Май",
+  "Июнь",
+  "Июль",
+  "Август",
+  "Сентябрь",
+  "Октябрь",
+  "Ноябрь",
+  "Декабрь",
+];
+
+export const CALENDAR_WEEKDAYS = ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"];
 
 export function parseDateTime(dateStr, time = "18:00") {
   if (!dateStr) return new Date(2026, 11, 16, 18, 0);
@@ -56,6 +71,7 @@ export function getCalendarData(dateStr) {
     weekday: WEEKDAYS[date.getDay()],
     weekdayUpper: WEEKDAYS_UPPER[date.getDay()],
     monthName: MONTHS[month],
+    monthNameNom: MONTHS_NOMINATIVE[month],
   };
 }
 
@@ -87,7 +103,7 @@ export function googleCalendarUrl(data) {
   const endHour = String((Number(h) + 2) % 24).padStart(2, "0");
   const compact = date.replaceAll("-", "");
   const text = encodeURIComponent(
-    `${data.groomName || ""} & ${data.brideName || ""}'s Wedding`
+    `Свадьба ${data.groomName || ""} и ${data.brideName || ""}`
   );
   const location = encodeURIComponent(
     `${data.locationName || ""}, ${data.address || ""}`
